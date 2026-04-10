@@ -1,0 +1,11 @@
+packages:
+  "lucide-react": "Terminal icons"
+  "clsx": "Class merging"
+  "tailwind-merge": "Class merging"
+
+images: []
+
+notes:
+  - "Bloomberg terminal aesthetic: Pure black background, zero border radius, monospace fonts only."
+  - "All data is simulated with robust mock hooks and intervals for 'live' effect."
+  - "Chart iframes embed DexScreener."
